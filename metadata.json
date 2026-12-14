@@ -1,6 +1,0 @@
-{
-  "name": "Zener M1 — Sonsuz Güçlü Kablosuz Mouse & Şarj Pad Sistemi",
-  "description": "8000 Hz yoklama hızı, 500 mAh batarya, %100'de pili devre dışı bırakan Akıllı Güç Bypass mimarisi ve iki farklı kablosuz şarj mouse pad seçeneğiyle kesintisiz donanım deneyimi.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
